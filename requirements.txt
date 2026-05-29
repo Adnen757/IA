@@ -1,0 +1,19 @@
+# Dépendances Python pour le projet de caméra Raspberry Pi
+# Installation: pip install -r requirements.txt
+
+# Caméra Raspberry Pi
+picamera2>=0.3.12
+
+# Traitement d'image
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Communication réseau (généralement inclus dans Python standard)
+# socket - inclus dans Python standard
+# threading - inclus dans Python standard
+# json - inclus dans Python standard
+# time - inclus dans Python standard
+
+# Pour le développement et débogage (optionnel)
+# matplotlib>=3.7.0  # Pour afficher des images si besoin
+# pillow>=10.0.0     # Alternative pour le traitement d'image
